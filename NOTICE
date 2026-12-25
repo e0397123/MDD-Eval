@@ -1,0 +1,12 @@
+MDD-Eval
+
+This repository includes third-party code:
+
+The files under bert/ are taken from or derived from Google's BERT
+(https://github.com/google-research/bert),
+Copyright 2018 The Google AI Language Team Authors,
+licensed under the Apache License, Version 2.0.
+
+tf_metrics.py is taken from or derived from tf_metrics by Guillaume Genthial
+(https://github.com/guillaumegenthial/tf_metrics),
+licensed under the Apache License, Version 2.0.

@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+type: software
+title: "MDD-Eval"
+abstract: "Code for MDD-Eval, a self-training approach on augmented data for multi-domain dialogue evaluation."
+version: 1.0.0
+authors:
+  - family-names: "Zhang"
+    given-names: "Chen"
+    orcid: "https://orcid.org/0000-0002-2406-8734"
+  - family-names: "D'Haro"
+    given-names: "Luis Fernando"
+    orcid: "https://orcid.org/0000-0002-3411-7384"
+  - family-names: "Friedrichs"
+    given-names: "Thomas"
+  - family-names: "Li"
+    given-names: "Haizhou"
+    orcid: "https://orcid.org/0000-0001-9158-9401"
+license: Apache-2.0
+repository-code: "https://github.com/e0397123/MDD-Eval"
+preferred-citation:
+  type: conference-paper
+  title: "MDD-Eval: Self-Training on Augmented Data for Multi-Domain Dialogue Evaluation"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Chen"
+      orcid: "https://orcid.org/0000-0002-2406-8734"
+    - family-names: "D'Haro"
+      given-names: "Luis Fernando"
+      orcid: "https://orcid.org/0000-0002-3411-7384"
+    - family-names: "Friedrichs"
+      given-names: "Thomas"
+    - family-names: "Li"
+      given-names: "Haizhou"
+      orcid: "https://orcid.org/0000-0001-9158-9401"
+  doi: "10.1609/aaai.v36i10.21420"
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "AAAI Conference on Artificial Intelligence"
+  volume: 36
+  issue: 10
+  start: 11657
+  end: 11666
+  year: 2022
